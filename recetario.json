@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "id": "rec-1",
+      "name": "Callos y cap i pota",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "",
+      "rating": ""
+    },
+    {
+      "id": "rec-2",
+      "name": "Albóndigas con tomate casero",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "",
+      "rating": ""
+    },
+    {
+      "id": "rec-3",
+      "name": "Calamares con alubias blancas",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "",
+      "rating": ""
+    },
+    {
+      "id": "rec-4",
+      "name": "Pastel de carne con puré de patata",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "",
+      "rating": ""
+    },
+    {
+      "id": "rec-5",
+      "name": "Pescado jugoso a la cazuela",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "",
+      "rating": ""
+    },
+    {
+      "id": "rec-6",
+      "name": "Pies de cerdo a la cazuela con setas o castañas",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "https://www.facebook.com/share/v/1dZZmEkYEx/",
+      "rating": ""
+    },
+    {
+      "id": "rec-7",
+      "name": "Ternera estofada al vino tinto",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "https://www.facebook.com/share/r/1FSuegpGLj/",
+      "rating": ""
+    },
+    {
+      "id": "rec-8",
+      "name": "Albóndigas en salsa de curry y coco",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "",
+      "rating": ""
+    },
+    {
+      "id": "rec-9",
+      "name": "Costillas de cerdo guisadas al vino tinto",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "",
+      "rating": ""
+    },
+    {
+      "id": "rec-10",
+      "name": "Arroz meloso marinero",
+      "ingredients": "",
+      "steps": "Ficha pendiente de trasladar desde el recetario original.",
+      "conservation": "",
+      "photo": "",
+      "link": "",
+      "rating": ""
+    }
+  ]
+}
