@@ -1,105 +1,712 @@
 {
-  "version": 1,
+  "version": 2,
+  "description": "Recetario familiar. Sin valoraciones individuales ni información médica personal.",
+  "updated_at": "2026-12-06",
   "recipes": [
     {
       "id": "rec-1",
       "name": "Callos y cap i pota",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "portions": "4–6",
+      "ingredients": "2 cebollas; 5 dientes de ajo; 3 tomates maduros; 1 vaso brandy; 1 kg cap i pota; 150 g chorizo; 150 g panceta; 1,5 l caldo carne; 1 cda pimentón dulce; 1 cayena; 2 hojas laurel; AOVE; sal; pimienta",
+      "steps": "1. Dorar panceta en tiras y reservar\n2. Rehogar cebolla y ajo picados 30 min\n3. Añadir tomate rallado y reducir\n4. Incorporar brandy y dejar reducir\n5. Añadir pimentón, cayena y panceta\n6. Incorporar cap i pota\n7. Añadir caldo y cocinar lentamente 30 min\n8. Añadir chorizo los últimos 10 min\n9. Salpimentar y reposar",
+      "conservation": "Nevera 3 días; congelador 2–3 meses; mejora reposado",
+      "adaptations": "SIBO: alternativa sin ajo ni cebolla enteros, comprobar embutidos; diabetes: ración moderada y verduras; niños: sin cayena.",
       "photo": "",
-      "link": "",
-      "rating": ""
+      "photo_query": "Fotografía orientativa de Callos y cap i pota",
+      "photo_is_illustrative": true,
+      "link": "https://www.facebook.com/share/r/1EPmz8nGZF/",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     },
     {
       "id": "rec-2",
       "name": "Albóndigas con tomate casero",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "portions": "6–8",
+      "ingredients": "500 g carne picada cerdo; 500 g carne picada ternera; 1 huevo; 30 g pan de molde; leche para remojar; sal; pimienta; aceite; salsa: 1 cebolla, 1 puerro, 2 zanahorias, 1/2 rama apio, 1 kg tomate natural, 500 ml caldo de carne",
+      "steps": "1. Mezclar carnes, huevo y pan remojado y salpimentar\n2. Formar y dorar albóndigas\n3. Rehogar cebolla, puerro, zanahoria y apio 10 min\n4. Añadir tomate y cocinar 45 min\n5. Triturar salsa y rectificar\n6. Añadir caldo y albóndigas y cocinar hasta que estén hechas",
+      "conservation": "Nevera 3 días; congelador 2–3 meses",
+      "adaptations": "SIBO: adaptar ajo/cebolla/puerro y pan según tolerancia; usar leche sin lactosa; diabetes: ajustar acompañamientos; niños: salsa triturada.",
       "photo": "",
-      "link": "",
-      "rating": ""
+      "photo_query": "Fotografía orientativa de Albóndigas con tomate casero",
+      "photo_is_illustrative": true,
+      "link": "https://www.facebook.com/share/r/18tcogqy12/",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     },
     {
       "id": "rec-3",
       "name": "Calamares con alubias blancas",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "portions": "4–6",
+      "ingredients": "3 cebollas; 6 dientes de ajo; 2 hojas laurel; 1 cayena; 1 kg calamares; 1 vaso vino blanco; 1 l fumet marisco; 1 cda tomate concentrado; 600 g alubias cocidas; AOVE; sal; pimienta",
+      "steps": "1. Dorar ajos\n2. Pochar cebollas en juliana hasta caramelizar\n3. Añadir laurel, cayena y tomate concentrado\n4. Añadir vino y reducir\n5. Incorporar calamares y fumet\n6. Añadir alubias cocidas\n7. Cocinar unos 15 min y comprobar terneza; rectificar",
+      "conservation": "Nevera hasta 2 días; congelador unos 2 meses",
+      "adaptations": "SIBO: evitar ajo/cebolla enteros y ajustar alubias; diabetes: contar hidratos de legumbres; niños: sin cayena.",
       "photo": "",
-      "link": "",
-      "rating": ""
+      "photo_query": "Fotografía orientativa de Calamares con alubias blancas",
+      "photo_is_illustrative": true,
+      "link": "https://www.facebook.com/share/r/19bcFNsxQJ/",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     },
     {
       "id": "rec-4",
       "name": "Pastel de carne con puré de patata",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "portions": "4–6",
+      "ingredients": "500 g ternera picada; 3 cebollas; 2 zanahorias; 1 pimiento verde; 1/2 pimiento rojo; 1 cda tomate concentrado; 1 cda pimentón; 1 cda orégano; 400 ml tomate natural; 5 patatas Monalisa; 100 g mantequilla; mozzarella; parmesano; AOVE; sal; pimienta",
+      "steps": "1. Cocer patatas\n2. Hacer puré con mantequilla, aceite, sal y pimienta\n3. Pochar verduras picadas\n4. Dorar carne\n5. Incorporar tomate concentrado, pimentón y orégano\n6. Añadir tomate natural y reducir\n7. Montar carne y puré en fuente\n8. Cubrir de mozzarella y parmesano y gratinar",
+      "conservation": "Nevera 3 días; congelador unos 2 meses",
+      "adaptations": "SIBO: sustituir cebolla; sin lactosa: mantequilla y quesos adecuados; diabetes: ajustar puré; niños: verduras trituradas.",
       "photo": "",
-      "link": "",
-      "rating": ""
+      "photo_query": "Fotografía orientativa de Pastel de carne con puré de patata",
+      "photo_is_illustrative": true,
+      "link": "https://www.facebook.com/share/r/1fNVXptpeY/",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     },
     {
       "id": "rec-5",
       "name": "Pescado jugoso a la cazuela",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "portions": "4–6",
+      "ingredients": "1 kg rape o merluza; harina de maíz; 1 pimiento verde grande; 5 dientes ajo; 300 g tomate maduro; perejil; 150 ml vino blanco o rancio; agua; AOVE; sal; pimienta",
+      "steps": "1. Salpimentar y enharinar ligeramente pescado\n2. Dorar y reservar\n3. Rehogar pimiento troceado\n4. Triturar ajo, tomate, perejil y vino\n5. Añadir a cazuela y reducir\n6. Añadir agua para salsa\n7. Devolver pescado y cocinar suavemente hasta que esté hecho",
+      "conservation": "Nevera hasta 2 días; congelador 1 mes con posible pérdida de textura",
+      "adaptations": "SIBO: usar aceite infusionado sin ajo sólido; diabetes: ajustar patata acompañante; niños: pescado sin espinas.",
       "photo": "",
-      "link": "",
-      "rating": ""
+      "photo_query": "Fotografía orientativa de Pescado jugoso a la cazuela",
+      "photo_is_illustrative": true,
+      "link": "https://www.facebook.com/share/v/1KS1BHSqE2/",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     },
     {
       "id": "rec-6",
       "name": "Pies de cerdo a la cazuela con setas o castañas",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "portions": "2–3",
+      "ingredients": "2 pies de cerdo en mitades; 2 cebollas (una para cocer); 2 tomates maduros; 1 copa vino rancio; laurel; tomillo; granos pimienta; agua; AOVE; sal; opcionales 250 g llenegues/setas o 2 puñados castañas cocidas",
+      "steps": "1. Cocer pies con una cebolla, laurel, tomillo y pimienta hasta tiernos (2–3 h olla normal, 45–60 min rápida aprox.)\n2. Escurrir y reservar caldo\n3. Sofreír otra cebolla\n4. Añadir tomates rallados\n5. Añadir vino y reducir\n6. Incorporar pies y caldo\n7. Añadir setas o castañas y ligar salsa",
+      "conservation": "Nevera 3 días; congelador 2–3 meses; gelifica en frío",
+      "adaptations": "SIBO: adaptar cebolla, setas/castañas; diabetes: contar castañas; niños: servir completamente deshuesado.",
       "photo": "",
+      "photo_query": "Fotografía orientativa de Pies de cerdo a la cazuela con setas o castañas",
+      "photo_is_illustrative": true,
       "link": "https://www.facebook.com/share/v/1dZZmEkYEx/",
-      "rating": ""
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     },
     {
       "id": "rec-7",
       "name": "Ternera estofada al vino tinto",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "portions": "4–6",
+      "ingredients": "1 kg espaldilla ternera; 1 cebolla; 3 dientes ajo; 1 tallo apio; 500 g patatas; 3 zanahorias; 350 ml vino tinto; 500 ml caldo carne; 1 cda tomate concentrado; 2 cdtas azúcar; 1 cda harina; 2 hojas laurel; 2 ramitas romero; sal; pimienta; aceite",
+      "steps": "1. Precalentar horno 170 °C\n2. Dorar ternera salpimentada y reservar\n3. Sofreír cebolla, apio y ajo\n4. Añadir tomate, azúcar y harina\n5. Reducir vino\n6. Añadir caldo, carne, laurel y romero\n7. Hornear tapado 2 h\n8. Añadir patatas y zanahorias\n9. Hornear aprox. 1 h más hasta tierna",
+      "conservation": "Nevera 3 días; congelador 2–3 meses, patata puede cambiar textura",
+      "adaptations": "SIBO: adaptar cebolla/ajo/apio; sin gluten: sustituir harina; diabetes: omitir azúcar y ajustar patata; niños: alternativa con caldo sin vino.",
       "photo": "",
+      "photo_query": "Fotografía orientativa de Ternera estofada al vino tinto",
+      "photo_is_illustrative": true,
       "link": "https://www.facebook.com/share/r/1FSuegpGLj/",
-      "rating": ""
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     },
     {
       "id": "rec-8",
-      "name": "Albóndigas en salsa de curry y coco",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "name": "Alubias blancas con almejas",
+      "portions": "4 aprox.",
+      "ingredients": "300 g alubias blancas secas; 400 g almejas; 2 cebollas; 4 ajos; 1 hoja laurel; 8–10 hebras azafrán; 1 cdta harina trigo; 100 ml vino blanco; 200 ml agua para salsa más agua de cocción; perejil; AOVE; sal",
+      "steps": "1. Remojar alubias la noche anterior\n2. Cocer con 1 cebolla, 2 ajos y laurel cubiertas de agua (olla exprés ~30 min desde presión; convencional 2–3 h hasta tiernas)\n3. Sofreír otros 2 ajos y segunda cebolla\n4. Añadir azafrán y harina\n5. Reducir vino 5 min\n6. Añadir 200 ml agua y almejas; pasar las que se abran a la olla y desechar las que permanezcan cerradas\n7. Añadir perejil y sofrito a alubias y cocinar 5 min",
+      "conservation": "Nevera 1–2 días; congelador 2 meses, almejas pierden textura",
+      "adaptations": "SIBO: las alubias pueden provocar síntomas; sustituir ajo/cebolla y ajustar cantidad; diabetes: contabilizar legumbres; niños: almejas aparte.",
       "photo": "",
-      "link": "",
-      "rating": ""
+      "photo_query": "Fotografía orientativa de Alubias blancas con almejas",
+      "photo_is_illustrative": true,
+      "link": "https://www.facebook.com/share/r/1EqXeWwkkz/",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     },
     {
       "id": "rec-9",
-      "name": "Costillas de cerdo guisadas al vino tinto",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "name": "Albóndigas de pollo en salsa de champiñones",
+      "portions": "4–6",
+      "ingredients": "800 g pollo picado; 2 huevos; 3 rebanadas pan de molde sin corteza; leche para remojar; ajo; perejil; cúrcuma; comino; AOVE; sal; pimienta; salsa: 400 g champiñones, ajo, 1/2 cebolla, 150 ml vino blanco, 300 ml caldo pollo, 1 cdta mostaza antigua, 100 ml nata cocina",
+      "steps": "1. Remojar pan en leche y mezclar con pollo, huevos, ajo, perejil, especias\n2. Formar albóndigas\n3. Dorar y reservar\n4. Sofreír ajo, cebolla y champiñones\n5. Reducir vino\n6. Añadir caldo y albóndigas, cocinar 15 min o hasta estar bien hechas\n7. Añadir mostaza y nata y cocinar 5 min más\n8. Decorar con perejil",
+      "conservation": "Nevera 2–3 días; congelador ~2 meses, nata puede separarse",
+      "adaptations": "SIBO: adaptar ajo, cebolla y champiñones; usar leche y nata sin lactosa; diabetes: ajustar pan y acompañamientos; niños: salsa suave.",
       "photo": "",
-      "link": "",
-      "rating": ""
+      "photo_query": "Fotografía orientativa de Albóndigas de pollo en salsa de champiñones",
+      "photo_is_illustrative": true,
+      "link": "https://www.facebook.com/share/v/1Psj5dJAKr/",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     },
     {
       "id": "rec-10",
-      "name": "Arroz meloso marinero",
-      "ingredients": "",
-      "steps": "Ficha pendiente de trasladar desde el recetario original.",
-      "conservation": "",
+      "name": "Albóndigas en salsa de curry y coco",
+      "portions": "3–4",
+      "ingredients": "500 g carne mixta cerdo/ternera; 1 huevo L; 1 cdta cúrcuma; 1 cdta comino; 1 cdta cilantro molido; 1 ajo; perejil; 2 puñados pan rallado; AOVE; sal; pimienta; salsa: 1 cebolla pequeña, 1 cda pasta de curry o curry polvo, 400 ml leche coco, 400 ml agua, cilantro/perejil",
+      "steps": "1. Batir huevo, especias, ajo y perejil\n2. Mezclar carne salpimentada y pan rallado y formar albóndigas\n3. Dorar y reservar\n4. Sofreír cebolla 10 min\n5. Añadir curry, leche de coco y agua\n6. Cocinar albóndigas en salsa 20 min o hasta hechas\n7. Decorar con perejil/cilantro",
+      "conservation": "Nevera 2–3 días; congelador 2 meses",
+      "adaptations": "SIBO: adaptar ajo, cebolla y curry; sin lactosa de origen; diabetes: controlar acompañamientos; niños: curry suave.",
       "photo": "",
+      "photo_query": "Fotografía orientativa de Albóndigas en salsa de curry y coco",
+      "photo_is_illustrative": true,
       "link": "",
-      "rating": ""
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-11",
+      "name": "Costillas de cerdo guisadas al vino tinto",
+      "portions": "3–4",
+      "ingredients": "750 g costillas cerdo; 2 ajos; 1/2 cebolla; 1 cda harina trigo; 100 ml vino tinto; 2 cdas tomate frito Hida; 600 ml caldo pollo; romero fresco; 2 patatas Agria; AOVE; sal; pimienta",
+      "steps": "1. Salpimentar y dorar costillas\n2. Sofreír ajo/cebolla 10 min\n3. Añadir harina y cocinar 5 min\n4. Reducir vino 5 min\n5. Añadir tomate, costillas, caldo y romero\n6. Cocinar tapado 1 h y destapado 30 min hasta tiernas\n7. Preparar patatas dentro o fritas aparte",
+      "conservation": "Nevera 2–3 días; congelador 2–3 meses, mejor sin patatas",
+      "adaptations": "SIBO: sustituir ajo/cebolla y comprobar tomate/caldo; diabetes: ajustar patata; niños: alternativa sin vino.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Costillas de cerdo guisadas al vino tinto",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-12",
+      "name": "Arroz meloso marinero",
+      "portions": null,
+      "ingredients": "150 g arroz carnaroli; 1 sepia pequeña; 1 calamar grande; 14 gambas blancas; 1 puñado chirlas/almejas; 1 ajo; 1 cebolla pequeña; 25 ml vino blanco; 1 cda tomate concentrado; 1 cda carne ñora; 2 cdas tomate frito; azafrán; 1 l caldo marisco; perejil; AOVE; sal",
+      "steps": "1. Calentar caldo\n2. Dorar ajo y sofreír cebolla 5 min\n3. Añadir sepia/calamar troceados y cocinar hasta tiernos\n4. Reducir vino blanco 5 min\n5. Añadir tomates, ñora y azafrán\n6. Añadir arroz y 3–4 cazos de caldo\n7. Cocinar ~18 min removiendo y añadiendo caldo\n8. Poner gambas en últimos minutos y chirlas abiertas al vapor al final\n9. Decorar con perejil",
+      "conservation": "Consumir recién hecho; refrigerar rápido las sobras y consumir en 24 h",
+      "adaptations": "SIBO: adaptar ajo/cebolla y revisar caldo; diabetes: ajustar arroz; Samuel: alternativa sin arroz; Paula: marisco limpio.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Arroz meloso marinero",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "raciones sin confirmar",
+        "enlace original individual sin confirmar",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-13",
+      "name": "Solomillo al ajillo con champiñones",
+      "portions": "3–4",
+      "ingredients": "500 g solomillo cerdo; 200 g champiñón portobello; 12 dientes ajo; 80 g vino blanco; 200 ml caldo carne; 1 cda maicena diluida en 35 ml agua; patatas fritas; 1 cda perejil; AOVE; sal; pimienta",
+      "steps": "1. Cortar solomillo en tacos\n2. Dorar ajos en cuartos y reservar\n3. Marcar tacos salpimentados\n4. Incorporar ajos y champiñones\n5. Añadir vino y reducir\n6. Añadir caldo y maicena diluida, hervir hasta espesar y cocinar carne completamente\n7. Añadir patatas fritas si se desea\n8. Terminar con perejil",
+      "conservation": "Nevera 2–3 días; congelador 1–2 meses sin patatas",
+      "adaptations": "SIBO: no apta tal cual por ajo y champiñones; diabetes: ajustar patatas; niños: patatas aparte.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Solomillo al ajillo con champiñones",
+      "photo_is_illustrative": true,
+      "link": "https://www.facebook.com/share/r/1Qihhrrs7X/",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-14",
+      "name": "Bowl de pollo chipotle y lima con arroz",
+      "portions": "4 según publicación",
+      "ingredients": "Pollo; chipotle; lima; arroz; cilantro; maíz; guacamole; queso feta; cebolla morada; pimiento rojo; otros toppings no identificados; cantidades no visibles",
+      "steps": "1. Marinar pollo con chipotle y lima (propuesta)\n2. Cocinar pollo a la plancha hasta hecho y cortar (propuesta)\n3. Preparar arroz con cilantro y lima (propuesta)\n4. Saltear maíz y pimiento (propuesta)\n5. Preparar guacamole (propuesta)\n6. Montar bowl con arroz, pollo y toppings (propuesta)",
+      "conservation": "Pollo y arroz 3 días bien refrigerados; guacamole y frescos aparte",
+      "adaptations": "SIBO: revisar cebolla, aguacate, chipotle; sin lactosa: feta adecuado; diabetes: ajustar arroz y maíz; Samuel: sustituir arroz; Paula: sin picante.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Bowl de pollo chipotle y lima con arroz",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "cantidades parciales o ambiguas",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-15",
+      "name": "Pan relleno de pollo con salsa de yogur",
+      "portions": null,
+      "ingredients": "Pollo; pan para rellenar; yogur; pepino; cebolla morada; condimentos y cantidades no visibles",
+      "steps": "1. Cocinar pollo a la plancha (propuesta)\n2. Preparar salsa de yogur, pepino y cebolla morada (propuesta)\n3. Calentar pan (propuesta)\n4. Rellenar con pollo y salsa (propuesta)",
+      "conservation": "Pollo 3 días en nevera; salsa de yogur 1–2 días separada del pan",
+      "adaptations": "Yogur sin lactosa; SIBO: ajustar cebolla y pepino; Paula: sin pepino; diabetes: ajustar pan.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Pan relleno de pollo con salsa de yogur",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "raciones sin confirmar",
+        "enlace original individual sin confirmar",
+        "cantidades parciales o ambiguas",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-16",
+      "name": "Solomillo de cerdo al Pedro Ximénez",
+      "portions": "3–4 aprox.",
+      "ingredients": "1 solomillo cerdo; 1 cebolla tierna (1/2 si muy grande); 100 ml caldo verduras; 80 ml nata líquida/crema de leche/crema de coco; chorrito Pedro Ximénez; 30 g mantequilla; perejil; AOVE; sal; pimienta",
+      "steps": "1. Cortar y dorar solomillo (propuesta)\n2. Sofreír cebolla (propuesta)\n3. Reducir Pedro Ximénez (propuesta)\n4. Añadir caldo, nata y mantequilla y ligar salsa (propuesta)\n5. Acabar solomillo en salsa sin resecar (propuesta)\n6. Perejil (propuesta)",
+      "conservation": "Nevera 2–3 días; congelador 2 meses, posible separación de salsa",
+      "adaptations": "SIBO: adaptar cebolla; sin lactosa: nata/mantequilla adecuadas; diabetes: PX dulce aporta azúcar; niños: variante sin vino.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Solomillo de cerdo al Pedro Ximénez",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-17",
+      "name": "Merluza a la cazuela con langostinos y almejas",
+      "portions": "4 aprox.",
+      "ingredients": "600–700 g lomos merluza; 300 g langostinos; 250 g almejas; 3 patatas medianas; 1 cebolla; 2 ajos; 2 tomates; 1 cda rasa harina; 150 ml vino blanco; 700–800 ml caldo langostinos; AOVE; perejil; sal; para caldo cabezas/cáscaras, 1 l agua, aceite",
+      "steps": "1. Pelar langostinos, reservar colas\n2. Rehogar cabezas/cáscaras, añadir 1 l agua 15–20 min y colar\n3. Pochar cebolla y ajo 12–15 min\n4. Añadir tomates rallados 8–10 min\n5. Cocinar harina 1 min y reducir vino\n6. Añadir patatas y 700–800 ml caldo, cocinar 15–20 min\n7. Añadir merluza unos minutos\n8. Incorporar almejas limpias y langostinos, tapar hasta hechos y almejas abiertas\n9. Desechar almejas cerradas, terminar con perejil y reposar",
+      "conservation": "Nevera 1–2 días; preferible consumir recién hecho",
+      "adaptations": "SIBO: adaptar ajo/cebolla; diabetes: ajustar patatas; niños: quitar espinas y conchas.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Merluza a la cazuela con langostinos y almejas",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-18",
+      "name": "Alubias con calabaza, chorizo y panceta",
+      "portions": "4 aprox.",
+      "ingredients": "300 g alubias blancas secas; 250 g calabaza; 100 g panceta; 100 g chorizo; 1 cebolla; 1 puerro; 3 ajos; 1 hoja laurel; 1 cdta pimentón dulce; AOVE; sal; agua",
+      "steps": "1. Remojar alubias una noche\n2. Colocar alubias, verduras, calabaza, laurel, chorizo, panceta y pimentón en cazuela\n3. Cubrir con agua fría y aceite\n4. Cocer suavemente medio tapado hasta tiernas, espumando y añadiendo agua caliente si hace falta\n5. Triturar verduras con caldo\n6. Trocear panceta y chorizo y devolver a cazuela\n7. Incorporar crema de verduras, ligar y rectificar",
+      "conservation": "Nevera 3 días; congelador 2–3 meses",
+      "adaptations": "SIBO: alubias, ajo, cebolla y puerro pueden causar síntomas; revisar chorizo; diabetes: contabilizar legumbres/calabaza; niños: embutido suave.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Alubias con calabaza, chorizo y panceta",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-19",
+      "name": "Sopa casera de pollo, garbanzos y fideos",
+      "portions": "3–4",
+      "ingredients": "2 jamoncitos pollo; 100–120 g garbanzos secos remojados; 1 zanahoria; 1/2 puerro; 1/2 cebolla; 1 tomate; 1–2 ajos; 1–1,2 l agua; 100 g fideos; sal; pimienta",
+      "steps": "1. Escurrir garbanzos\n2. Poner pollo, verduras troceadas, garbanzos y agua en olla exprés\n3. Salpimentar, cocinar 20–25 min a presión alta desde alcanzar presión, comprobar garbanzos\n4. Despresurizar\n5. Retirar pollo y deshuesar (propuesta)\n6. Colar o triturar verduras (propuesta)\n7. Cocer fideos en caldo según envase (propuesta)\n8. Añadir pollo y garbanzos (propuesta)",
+      "conservation": "Nevera 3 días; congelador 2–3 meses preferiblemente sin fideos",
+      "adaptations": "SIBO: revisar garbanzos y verduras; diabetes: ajustar conjuntamente garbanzos y fideos; niños: pollo deshuesado.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Sopa casera de pollo, garbanzos y fideos",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-20",
+      "name": "Albóndigas caseras en salsa de verduras con patatas",
+      "portions": "4",
+      "ingredients": "500 g carne mixta picada; 1 huevo; 1 cdta ajo en polvo; perejil; 50 g miga de pan; 50 ml leche; sal; pimienta; harina para rebozar; AOVE; salsa: 1 cebolla grande, 2 zanahorias, 2 ajos, 1 cdta rasa harina, 100 ml vino blanco, 600 ml caldo carne, 1 laurel, sal, pimienta; patatas para freír",
+      "steps": "1. Remojar miga en leche\n2. Mezclar carne, miga, huevo, ajo polvo, perejil, sal y pimienta\n3. Formar albóndigas y enharinar\n4. Dorar y reservar\n5. Sofreír cebolla, zanahoria y ajo\n6. Cocinar harina 1 min y reducir vino\n7. Añadir caldo y laurel y cocer unos minutos\n8. Retirar laurel, triturar salsa\n9. Reincorporar albóndigas 15–20 min hasta hechas\n10. Freír patatas y poner encima al servir",
+      "conservation": "Nevera 2–3 días; congelador 2–3 meses sin patatas",
+      "adaptations": "SIBO: adaptar ajo/cebolla/pan; leche sin lactosa; diabetes: ajustar patata y pan; niños: salsa triturada.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Albóndigas caseras en salsa de verduras con patatas",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-21",
+      "name": "Contramuslos de pollo con mostaza y miel",
+      "portions": "6 contramuslos",
+      "ingredients": "6 contramuslos pollo sin piel; 2 cdtas pimentón dulce; 1 cdta ajo polvo; 1 cdta tomillo; pimienta; sal; AOVE; salsa: 1 cebolla grande, 2 cdas mostaza Dijon, 1 cda mostaza antigua, 2 cdas miel, 60 ml vino blanco, 225 ml caldo pollo, 90 ml nata cocina, perejil",
+      "steps": "1. Aliñar contramuslos con especias y aceite\n2. Dorarlos y reservar\n3. Sofreír cebolla\n4. Añadir vino y reducir 1–2 min\n5. Añadir mostazas y miel\n6. Añadir caldo, devolver pollo y tapar 10–12 min o hasta cocido\n7. Añadir nata y cocinar suavemente 2–3 min\n8. Perejil fresco",
+      "conservation": "Nevera 2–3 días; congelador 2 meses, salsa puede separarse",
+      "adaptations": "SIBO: adaptar cebolla y ajo; nata sin lactosa; diabetes: miel añade azúcar; niños: preparar sin vino y mostaza suave.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Contramuslos de pollo con mostaza y miel",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-22",
+      "name": "Costillas de cerdo al ajillo",
+      "portions": "4–5 aprox.",
+      "ingredients": "1,25 kg costillas cerdo; 1 cabeza ajos; ramitas perejil; 20–25 granos pimienta; 2 hojas laurel; 3–4 cdas aceite; 250 ml vino blanco; agua o caldo para cubrir; sal",
+      "steps": "1. Salpimentar y dorar costillas (propuesta)\n2. Añadir ajos, laurel y pimienta (propuesta)\n3. Incorporar vino y reducir (propuesta)\n4. Cubrir con caldo/agua y cocinar 60–90 min o hasta tiernas (propuesta)\n5. Reducir salsa y terminar con perejil (propuesta)",
+      "conservation": "Nevera 3 días; congelador 2–3 meses",
+      "adaptations": "SIBO: sustituir ajo entero por aceite infusionado; diabetes: ajustar acompañamiento; niños: alternativa sin vino.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Costillas de cerdo al ajillo",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-23",
+      "name": "Asado de cerdo a la naranja",
+      "portions": "6–8 aprox.",
+      "ingredients": "Marinado: 125 ml zumo naranja, 3 cdas AOVE, 3 cdas mostaza, 2 cdas salsa soja, 4 ajos, 1 cdta tomillo, 1 cdta romero, 1 cdta pimentón dulce; asado: 1,5 kg cabezada cerdo, sal, pimienta, 1 cda aceite, 250 ml caldo carne, 1 cdta maicena; glaseado: 1 cda mantequilla, ralladura 1 naranja, 375 ml zumo naranja, 3 cdas miel",
+      "steps": "1. Mezclar marinado y cubrir carne (tiempo marinado no visible)\n2. Precalentar horno 180 °C\n3. Colocar carne con caldo y cubrir aluminio (propuesta)\n4. Hornear 60 min\n5. Preparar glaseado con mantequilla, naranja y miel (propuesta)\n6. Destapar, dar vuelta y cubrir con glaseado\n7. Hornear 30 min más girando y regando con salsa\n8. Comprobar cocción, reposar\n9. Espesar salsa con maicena disuelta si necesita (propuesta)",
+      "conservation": "Nevera 3 días; congelador 2–3 meses",
+      "adaptations": "SIBO: adaptar ajo y miel; sin lactosa: mantequilla adecuada; diabetes: glaseado con zumo y miel rico en azúcar; niños: salsa aparte.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Asado de cerdo a la naranja",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-24",
+      "name": "Pechugas de pollo con salsa cremosa de champiñones",
+      "portions": "4 aprox.",
+      "ingredients": "600 g pechuga pollo (2) en filetes; 300 g champiñones; 2 ajos; 1/2 cebolla; 2 cdas aceite; 3 cdas vino blanco; 200 ml caldo pollo; 200 ml nata cocina; nuez moscada; sal; pimienta; opcional 1 cdta maicena y 1/2 vaso caldo pollo; perejil",
+      "steps": "1. Salpimentar y dorar pollo (propuesta)\n2. Sofreír ajo y cebolla (propuesta)\n3. Saltear champiñones (propuesta)\n4. Reducir vino (propuesta)\n5. Añadir caldo y nata (propuesta)\n6. Condimentar y espesar con maicena opcional (propuesta)\n7. Terminar pollo en salsa hasta cocinado (propuesta)\n8. Perejil opcional",
+      "conservation": "Nevera 2–3 días; congelador 2 meses, nata puede separarse",
+      "adaptations": "SIBO: adaptar ajo/cebolla/champiñones; nata sin lactosa; niños: salsa triturada.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Pechugas de pollo con salsa cremosa de champiñones",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-25",
+      "name": "Pollo en salsa al curry y leche de coco",
+      "portions": "4–5 aprox.",
+      "ingredients": "1 kg pollo; 2 ajos; 1 cebolla pequeña; 1 puerro; 500 ml caldo pollo; 1/2 cdta pimentón; 1 cdta curry; jengibre cantidad no indicada; 100 ml leche coco; AOVE; sal; pimienta; perejil",
+      "steps": "1. Salpimentar y dorar pollo (propuesta)\n2. Sofreír cebolla, ajo y puerro (propuesta)\n3. Añadir curry, pimentón y jengibre (propuesta)\n4. Verter caldo y reincorporar pollo (propuesta)\n5. Cocinar 25–40 min según piezas, hasta completamente hecho (propuesta)\n6. Añadir leche de coco y ligar salsa (propuesta)\n7. Terminar con perejil (propuesta)",
+      "conservation": "Nevera 3 días; congelador 2 meses",
+      "adaptations": "SIBO: adaptar cebolla/ajo/puerro; leche de coco sin lactosa, revisar ingredientes; diabetes: ajustar acompañamientos; niños: curry suave.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Pollo en salsa al curry y leche de coco",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "cantidades parciales o ambiguas",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-26",
+      "name": "Carcamusas toledanas",
+      "portions": "5–6 aprox.",
+      "ingredients": "1 kg magro cerdo; 100 g chorizo; 100 g jamón serrano; 1 cebolla grande; 4 ajos; 200 ml vino blanco; 600 ml caldo carne; 150 g guisantes; 4 cdas tomate frito; 1 guindilla; orégano; AOVE; sal; pimienta",
+      "steps": "1. Dorar dados de cerdo (propuesta)\n2. Sofreír cebolla y ajo (propuesta)\n3. Añadir chorizo y jamón (propuesta)\n4. Incorporar tomate, orégano y guindilla (propuesta)\n5. Devolver carne, reducir vino (propuesta)\n6. Añadir caldo y cocinar 45–60 min hasta tierno (propuesta)\n7. Añadir guisantes hacia final y reducir (propuesta)\n8. Ajustar sal (propuesta)",
+      "conservation": "Nevera 3 días; congelador 2–3 meses",
+      "adaptations": "SIBO: adaptar ajo/cebolla/guisantes y embutidos; diabetes: ajustar pan; niños: sin guindilla.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Carcamusas toledanas",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-27",
+      "name": "Bacalao à Brás",
+      "portions": "4",
+      "ingredients": "4 huevos; 400 g bacalao desalado; 300 g patatas; 2 cebollas medianas; aceite oliva; sal",
+      "steps": "1. Desmigar bacalao y quitar espinas (propuesta)\n2. Cortar patatas paja y freírlas (propuesta)\n3. Pochar cebolla en juliana (propuesta)\n4. Añadir bacalao y saltear (propuesta)\n5. Añadir patatas (propuesta)\n6. Incorporar huevos batidos y cuajar removiendo suavemente (propuesta)",
+      "conservation": "Mejor recién hecho; sobras refrigeradas y consumir preferiblemente 24 h",
+      "adaptations": "SIBO: adaptar cebolla; sin lácteos; diabetes: ajustar patatas; niños: retirar espinas.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Bacalao à Brás",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-28",
+      "name": "Puchero tradicional con garbanzos y carnes",
+      "portions": "4–5",
+      "ingredients": "300 g garbanzos secos; 1 muslo y contramuslo pollo; 300 g jarrete ternera; 2 huesos blancos; 1 trozo corteza salada; 1 trozo costilla salada; 1 trozo tocino fresco; 2 ramas apio; 1 puerro; 1 zanahoria; 1 patata; agua; sal si necesita; hierbabuena",
+      "steps": "1. Remojar garbanzos noche anterior (propuesta)\n2. Lavar piezas saladas (propuesta)\n3. Hervir carnes y huesos y espumar (propuesta)\n4. Añadir garbanzos al agua caliente y verduras (propuesta)\n5. Cocer lentamente 2–3 h o más hasta tiernos (propuesta)\n6. Retirar huesos, desmenuzar carne y acabar con hierbabuena (propuesta)",
+      "conservation": "Nevera 2–3 días; congelador 2–3 meses, enfriar rápido",
+      "adaptations": "SIBO: garbanzos/puerro/apio pueden ser problemáticos; diabetes: ajustar garbanzos y patata; niños: retirar huesos.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Puchero tradicional con garbanzos y carnes",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-29",
+      "name": "Sopa juliana de verduras",
+      "portions": "4",
+      "ingredients": "Caldo: 1 cebolla, verde de puerro, verde apio, trozo pimiento rojo, 1 tomate, trozo nabo, peladuras 2 zanahorias lavadas, 1,6 l agua, sal, 1 cdta AOVE; sopa: 2 zanahorias, 1 puerro, 1 rama apio, 200 g repollo, 1 calabacín pequeño, 1,2 l caldo, 1/2 cdta pimentón, pimienta, sal, 2 cdas AOVE",
+      "steps": "1. Cocer ingredientes del caldo 35–45 min y colar (propuesta)\n2. Cortar verduras juliana (propuesta)\n3. Rehogar 8–10 min (propuesta)\n4. Añadir pimentón (propuesta)\n5. Verter caldo y cocinar 15–20 min hasta tiernas (propuesta)\n6. Rectificar (propuesta)",
+      "conservation": "Nevera 3 días; congelador 2 meses",
+      "adaptations": "SIBO: adaptar cebolla, puerro y repollo; sin lactosa; niños: verduras finas o trituradas.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Sopa juliana de verduras",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-30",
+      "name": "Rollo de espinacas y salmón ahumado",
+      "portions": "8–10",
+      "ingredients": "400 g espinacas; 250 g salmón ahumado; 150 g queso crema; 3 huevos; 1–2 ajos; puñado queso rallado; AOVE; sal; pimienta",
+      "steps": "1. Saltear y escurrir espinacas (propuesta)\n2. Mezclar con huevos y queso rallado (propuesta)\n3. Extender base y hornear 180 °C 12–15 min hasta cuajada (propuesta)\n4. Enfriar, untar queso crema y distribuir salmón (propuesta)\n5. Enrollar y refrigerar antes de cortar (propuesta)",
+      "conservation": "Refrigerar; consumir preferiblemente en 24 h; no congelar montado",
+      "adaptations": "SIBO: adaptar ajo; quesos sin lactosa; revisar sal del salmón ahumado; niños: opcional salmón cocinado.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Rollo de espinacas y salmón ahumado",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-31",
+      "name": "Fideuá de gambas y calamares",
+      "portions": "4",
+      "ingredients": "350 g fideos n.º 4; 250 g gambas enteras; 300 g calamares; 4 ajos; 1 cebolla grande; 1 puerro; 1 zanahoria; 1 tomate; 1 cda tomate concentrado; 1 sobre azafrán polvo; 1 laurel; 50 ml brandy/coñac; 1,3 l agua; AOVE; guindilla pequeña opcional; sal",
+      "steps": "1. Pelar gambas y reservar colas (propuesta)\n2. Hacer caldo de cáscaras/cabezas con agua, parte verduras y laurel, colar (propuesta)\n3. Sofreír verduras (propuesta)\n4. Añadir calamares y tomate/concentrado (propuesta)\n5. Reducir brandy (propuesta)\n6. Añadir fideos, azafrán y caldo caliente (propuesta)\n7. Cocinar según fabricante, añadir gambas al final (propuesta)\n8. Reposar (propuesta)",
+      "conservation": "Preferible recién hecha; sobras refrigerar rápido y consumir 24 h",
+      "adaptations": "SIBO: adaptar ajo/cebolla/puerro; diabetes: ajustar fideos; Samuel: alternativa al arroz; Paula: sin guindilla.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Fideuá de gambas y calamares",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-32",
+      "name": "Salmón a la florentina",
+      "portions": "4",
+      "ingredients": "4 lomos salmón; 1 cebolla; 2 ajos; 4 champiñones grandes; 400 g espinacas; 300 ml nata cocina; 80 ml vino blanco; AOVE; sal; pimienta; escamas pimiento picante",
+      "steps": "1. Dorar salmón salpimentado y reservar (propuesta)\n2. Sofreír cebolla y ajos (propuesta)\n3. Saltear champiñones y espinacas (propuesta)\n4. Reducir vino (propuesta)\n5. Añadir nata y ligar (propuesta)\n6. Reincorporar salmón y terminar cocción (propuesta)\n7. Acabar con pimiento picante opcional (propuesta)",
+      "conservation": "Nevera 1–2 días; congelación posible con cambio textura",
+      "adaptations": "SIBO: adaptar ajo/cebolla/champiñones; nata sin lactosa; diabetes: ajustar guarnición; niños: sin picante.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Salmón a la florentina",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-33",
+      "name": "Arroz meloso con chipirones y berberechos de Noia",
+      "portions": "2",
+      "ingredients": "200 g arroz bomba; 300 g chipirones; 600 g berberechos Noia; 200 ml agua; 650 ml fumet pescado; 1 cebolla morada; 1/2 pimiento italiano; 1/4 pimiento rojo; 3 ajos; 4 cdas tomate rallado; 100 ml vino blanco; 0,1 g azafrán infusionado en 50 ml de caldo; AOVE; sal; pimienta; perejil mencionado en preparación",
+      "steps": "1. Picar hortalizas; limpiar berberechos en agua salada fría 1 h refrigerados\n2. Rehogar hortalizas 7–8 min y tomate rallado 15–20 min\n3. Reducir vino; añadir chipirones 5 min\n4. Añadir algo de agua y cocinar chipirones tapados unos 30 min hasta tiernos\n5. Añadir arroz, fumet e infusión de azafrán, cocinar hasta punto removiendo ocasionalmente\n6. Añadir berberechos al final y tapar hasta abrir; desechar cerrados\n7. Añadir perejil y reposar 5 min",
+      "conservation": "Mejor recién hecho; sobras refrigerar rápido y consumir 24 h",
+      "adaptations": "SIBO: adaptar ajo/cebolla y fumet; diabetes: ajustar arroz; Samuel: alternativa sin arroz; Paula: marisco sin conchas.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Arroz meloso con chipirones y berberechos de Noia",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-34",
+      "name": "Fideos guisados con carne y setas",
+      "portions": null,
+      "ingredients": "Carne para guisar cantidad y corte no visibles; fideos cantidad no visible; 200 g setas portobello/shimeji/shiitake; 1 cebolla; 1/3 pimiento verde; 1/3 pimiento rojo; 3 ajos; 200 g tomate rallado; 100 ml vino blanco; 0,1 g azafrán infusionado; caldo/agua cantidad no visible; AOVE; sal; pimienta; perejil",
+      "steps": "1. Picar cebolla, pimientos y ajo; cortar setas\n2. Dorar carne y reservar; sofreír verduras y tomate (parcialmente reconstruido)\n3. Reincorporar carne y setas, añadir vino y reducir\n4. Añadir caldo/agua y hervir tapado suave unos 40 min hasta carne tierna\n5. Añadir azafrán y fideos y cocinar unos 15 min o según tipo, ajustando líquido\n6. Rectificar sal",
+      "conservation": "Nevera 2–3 días; congelar preferentemente sin fideos",
+      "adaptations": "SIBO: adaptar cebolla/ajo y setas; diabetes: ajustar fideos; Samuel: opción con pasta.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Fideos guisados con carne y setas",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "raciones sin confirmar",
+        "enlace original individual sin confirmar",
+        "cantidades parciales o ambiguas",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-35",
+      "name": "Ensalada mediterránea de sandía y queso de cabra",
+      "portions": "2",
+      "ingredients": "200–250 g sandía; 120 g queso cabra o feta; pepino: publicación repite 100 g y 150 g sin aclarar; 10–12 tomates cherry; 50 g rúcula; 1/2 cebolla morada; 10–12 aceitunas suaves; vinagreta: 60 ml AOVE, 25 ml limón, 1 cdta Dijon, 1 ajo rallado, sal, pimienta, orégano opcional",
+      "steps": "1. Cortar sandía, pepino, cebolla y tomates (propuesta)\n2. Mezclar con rúcula, queso y aceitunas (propuesta)\n3. Batir vinagreta de aceite, limón, Dijon, ajo y condimentos (propuesta)\n4. Aliñar al servir (propuesta)",
+      "conservation": "Consumir recién hecha; guardar ingredientes separados hasta día siguiente",
+      "adaptations": "SIBO: adaptar sandía, cebolla, ajo y queso; sin lactosa: queso adecuado; diabetes: contar sandía; Paula: sin pepino.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Ensalada mediterránea de sandía y queso de cabra",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "enlace original individual sin confirmar",
+        "cantidades parciales o ambiguas",
+        "pasos orientativos no contrastados con vídeo original",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-36",
+      "name": "Rabo de ternera estofado con chocolate",
+      "portions": null,
+      "ingredients": "1,2 kg rabo ternera; 1 zanahoria; 1 cebolla; 1/4 puerro; 1 tomate; 1/4 pimiento verde y/o rojo opcional; 20 g chocolate 80%; 1 vaso vino tinto; ~800 ml agua; 3 hojas laurel; AOVE; sal; pimienta",
+      "steps": "1. Salpimentar, dorar rabo y reservar\n2. Rehogar verduras troceadas 10–15 min\n3. Añadir vino y reducir\n4. Reincorporar rabo y agua casi hasta cubrir, cocinar tapado 3 h a fuego muy suave hasta tierno\n5. Retirar carne; triturar verduras, caldo y chocolate y colar\n6. Reducir salsa unos 10 min\n7. Reincorporar rabo y cocinar hasta consistencia deseada",
+      "conservation": "Nevera 3 días; congelador 2–3 meses",
+      "adaptations": "SIBO: adaptar cebolla/puerro; chocolate comprobar lactosa; diabetes: chocolate 80% contiene algo de azúcar; niños: deshuesar y variante sin vino.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de Rabo de ternera estofado con chocolate",
+      "photo_is_illustrative": true,
+      "link": "",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "raciones sin confirmar",
+        "enlace original individual sin confirmar",
+        "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
     }
-  ]
+  ],
+  "pending_unmatched_original_links": [
+    "https://www.facebook.com/share/r/1FfQdjtcuY/",
+    "https://www.facebook.com/share/r/19kXhFQHGS/"
+  ],
+  "privacy": "Las valoraciones personales se gestionan fuera de este repositorio."
 }
