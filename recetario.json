@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "description": "Recetario familiar. Sin valoraciones individuales ni información médica personal.",
   "updated_at": "2026-12-07",
   "recipes": [
@@ -19,7 +19,15 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Guisos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍲",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-2",
@@ -37,7 +45,15 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-3",
@@ -55,7 +71,15 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Guisos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍲",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-4",
@@ -73,7 +97,15 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-5",
@@ -91,7 +123,15 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Pescados y mariscos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🐟",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-6",
@@ -109,7 +149,15 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Guisos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍲",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-7",
@@ -127,7 +175,15 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Guisos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍲",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-8",
@@ -145,7 +201,15 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Legumbres",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🫘",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-9",
@@ -163,7 +227,16 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida",
+        "Cena"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-10",
@@ -182,7 +255,15 @@
       "pending": [
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-11",
@@ -201,7 +282,15 @@
       "pending": [
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Guisos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍲",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-12",
@@ -221,7 +310,15 @@
         "raciones sin confirmar",
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Arroces",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍚",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-13",
@@ -239,7 +336,15 @@
       "rating_status": "Pendiente de probar",
       "pending": [
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-14",
@@ -260,7 +365,15 @@
         "cantidades parciales o ambiguas",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Arroces",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍚",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-15",
@@ -282,7 +395,15 @@
         "cantidades parciales o ambiguas",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Bocadillos y wraps",
+      "meal_types": [
+        "Cena"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥙",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-16",
@@ -302,7 +423,15 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-17",
@@ -321,7 +450,15 @@
       "pending": [
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Pescados y mariscos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🐟",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-18",
@@ -340,7 +477,15 @@
       "pending": [
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Legumbres",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🫘",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-19",
@@ -360,7 +505,16 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Sopas y cremas",
+      "meal_types": [
+        "Comida",
+        "Cena"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥣",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-20",
@@ -379,7 +533,15 @@
       "pending": [
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-21",
@@ -398,7 +560,15 @@
       "pending": [
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-22",
@@ -418,7 +588,15 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-23",
@@ -438,7 +616,15 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-24",
@@ -458,7 +644,15 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-25",
@@ -479,7 +673,15 @@
         "cantidades parciales o ambiguas",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Carnes",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥩",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-26",
@@ -499,7 +701,15 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Pescados y mariscos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🐟",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-27",
@@ -519,7 +729,16 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Sopas y cremas",
+      "meal_types": [
+        "Comida",
+        "Cena"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥣",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-28",
@@ -539,7 +758,16 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Sopas y cremas",
+      "meal_types": [
+        "Comida",
+        "Cena"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥣",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-29",
@@ -559,7 +787,15 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Entrantes",
+      "meal_types": [
+        "Cena"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍽️",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-30",
@@ -579,7 +815,15 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Pasta y fideuás",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍝",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-31",
@@ -599,7 +843,15 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Pescados y mariscos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🐟",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-32",
@@ -619,7 +871,15 @@
         "enlace original individual sin confirmar",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Arroces",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍚",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-33",
@@ -638,7 +898,15 @@
       "pending": [
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Pasta y fideuás",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍝",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-34",
@@ -660,7 +928,15 @@
         "cantidades parciales o ambiguas",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Ensaladas",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🥗",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-35",
@@ -681,7 +957,15 @@
         "cantidades parciales o ambiguas",
         "pasos orientativos no contrastados con vídeo original",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Guisos",
+      "meal_types": [
+        "Cena"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍲",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-36",
@@ -701,7 +985,15 @@
         "raciones sin confirmar",
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
-      ]
+      ],
+      "category": "Guisos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Sin especificar",
+      "photos": [],
+      "cover_emoji": "🍲",
+      "photo_status": "Pendiente de fotografía verificada"
     },
     {
       "id": "rec-37",
@@ -725,7 +1017,15 @@
         "Número de raciones",
         "Fotografía con URL verificada y permiso de uso",
         "Instrucciones específicas de conservación de la fuente"
-      ]
+      ],
+      "category": "Pescados y mariscos",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Monsieur Cuisine",
+      "photos": [],
+      "cover_emoji": "🐟",
+      "photo_status": "Pendiente de fotografía verificada"
     }
   ],
   "pending_unmatched_original_links": [
