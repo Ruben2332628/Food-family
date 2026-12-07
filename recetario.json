@@ -1,7 +1,7 @@
 {
   "version": 2,
   "description": "Recetario familiar. Sin valoraciones individuales ni información médica personal.",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "recipes": [
     {
       "id": "rec-1",
@@ -701,6 +701,30 @@
         "raciones sin confirmar",
         "enlace original individual sin confirmar",
         "URL de fotografía orientativa no proporcionada ni verificada"
+      ]
+    },
+    {
+      "id": "rec-37",
+      "name": "Merluza marinada y arroz con verduras",
+      "portions": null,
+      "ingredients": "Merluza; arroz; verduras (variedades y cantidades pendientes); marinada: salsa de soja, aceite de oliva, vinagre, rodajas de limón, miel, jengibre y ajo. Todas las cantidades pendientes de verificar.",
+      "steps": "Preparación original paso a paso pendiente de verificar. El vídeo de Lidl confirma la combinación de ingredientes para la marinada, pero no se dispone de instrucciones completas comprobadas.",
+      "conservation": "Pendiente de verificar para esta preparación; conservar pescado y arroz cocinados refrigerados rápidamente y no dejarlos a temperatura ambiente.",
+      "adaptations": "Rubén: revisar ajo y otros componentes según tolerancia SIBO; Yolanda: contabilizar arroz y miel por diabetes tipo 2; Samuel: alternativa al arroz; Paula: comprobar verduras y evitar pepino si se incorporase. Son sugerencias de adaptación, no indicaciones del vídeo.",
+      "photo": "",
+      "photo_query": "Fotografía orientativa de merluza marinada y arroz con verduras Lidl Monsieur Cuisine",
+      "photo_is_illustrative": true,
+      "link": "https://recetas.lidl.es/recetas/merluza-marinada-y-arroz-con-verduras",
+      "video_link": "https://www.youtube.com/watch?v=2vJ8QYhLQc0",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "Cantidades exactas de todos los ingredientes",
+        "Variedades y cantidades de verduras",
+        "Preparación original completa y tiempos por paso",
+        "Número de raciones",
+        "Fotografía con URL verificada y permiso de uso",
+        "Instrucciones específicas de conservación de la fuente"
       ]
     }
   ],
