@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "description": "Recetario familiar. Sin valoraciones individuales ni información médica personal.",
   "updated_at": "2026-12-07",
   "recipes": [
@@ -27,7 +27,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍲",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "callos guiso",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-2",
@@ -53,7 +55,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "albóndigas tomate",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-3",
@@ -79,7 +83,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍲",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "calamares alubias",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-4",
@@ -105,7 +111,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "shepherd pie",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-5",
@@ -131,7 +139,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🐟",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "merluza salsa",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-6",
@@ -157,7 +167,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍲",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "pig trotters stew",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-7",
@@ -183,7 +195,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍲",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "beef bourguignon",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-8",
@@ -209,7 +223,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🫘",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "fabes almejas",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-9",
@@ -236,7 +252,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "chicken meatballs mushroom",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-10",
@@ -263,7 +281,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "meatballs curry",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-11",
@@ -290,7 +310,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍲",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "costillas cerdo guiso",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-12",
@@ -318,7 +340,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍚",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "seafood risotto",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-13",
@@ -344,7 +368,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "solomillo ajillo",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-14",
@@ -373,7 +399,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍚",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "chicken rice bowl",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-15",
@@ -403,7 +431,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥙",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "chicken pita wrap",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-16",
@@ -431,7 +461,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "pork tenderloin sauce",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-17",
@@ -458,7 +490,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🐟",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "hake clams shrimp",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-18",
@@ -485,7 +519,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🫘",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "fabada chorizo",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-19",
@@ -514,7 +550,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥣",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "chicken noodle soup",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-20",
@@ -541,7 +579,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "albóndigas salsa",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-21",
@@ -568,7 +608,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "chicken thighs mustard",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-22",
@@ -596,7 +638,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "costillas al ajillo",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-23",
@@ -624,7 +668,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "roast pork orange",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-24",
@@ -652,7 +698,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "chicken mushroom cream",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-25",
@@ -681,7 +729,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥩",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "chicken curry",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-26",
@@ -709,7 +759,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🐟",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "carcamusas",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-27",
@@ -738,7 +790,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥣",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "bacalhau à brás",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-28",
@@ -767,7 +821,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥣",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "puchero español",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-29",
@@ -795,7 +851,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍽️",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "vegetable julienne soup",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-30",
@@ -823,7 +881,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍝",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "salmon spinach roulade",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-31",
@@ -851,7 +911,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🐟",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "fideuà",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-32",
@@ -879,7 +941,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍚",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "salmon florentine",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-33",
@@ -906,7 +970,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍝",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "arroz marisco",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-34",
@@ -936,7 +1002,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🥗",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "noodle beef stew",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-35",
@@ -965,7 +1033,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍲",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "watermelon feta salad",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-36",
@@ -993,7 +1063,9 @@
       "device": "Sin especificar",
       "photos": [],
       "cover_emoji": "🍲",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "oxtail stew",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     },
     {
       "id": "rec-37",
@@ -1025,7 +1097,9 @@
       "device": "Monsieur Cuisine",
       "photos": [],
       "cover_emoji": "🐟",
-      "photo_status": "Pendiente de fotografía verificada"
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "hake rice vegetables",
+      "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
     }
   ],
   "pending_unmatched_original_links": [
