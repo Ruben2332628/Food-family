@@ -1278,5 +1278,25 @@
     "https://www.facebook.com/share/r/1FfQdjtcuY/",
     "https://www.facebook.com/share/r/19kXhFQHGS/"
   ],
-  "privacy": "Las valoraciones personales se gestionan fuera de este repositorio."
+  "privacy": "Las valoraciones personales se gestionan fuera de este repositorio.",
+  "pending_monsieur_cuisine_sources": [
+    {
+      "title": "Caldo de verduras",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/caldo-de-verduras",
+      "description": "Receta rica, fácil y súper súper completa",
+      "status": "Pendiente de ingredientes, pasos y cantidades para 4 raciones"
+    },
+    {
+      "title": "Pollo con almendras para principiantes",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/pollo-con-almendras-para-principiantes",
+      "description": "La fuente sugiere arroz blanco de acompañamiento, no incluido en la receta",
+      "status": "Pendiente de ingredientes, pasos y cantidades para 4 raciones"
+    },
+    {
+      "title": "Risotto Carbonara",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/risotto-carbonara-1",
+      "description": "Receta fácil y deliciosa para toda la familia",
+      "status": "Pendiente de ingredientes, pasos y cantidades para 4 raciones"
+    }
+  ]
 }
