@@ -1,7 +1,7 @@
 {
-  "version": 4,
+  "version": 5,
   "description": "Recetario familiar. Sin valoraciones individuales ni información médica personal.",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "recipes": [
     {
       "id": "rec-1",
@@ -1100,6 +1100,178 @@
       "photo_status": "Pendiente de fotografía verificada",
       "photo_search": "hake rice vegetables",
       "photo_policy": "Fotografías reales de Wikimedia Commons con licencia y atribución, o imagen original verificada; sin ilustraciones generadas."
+    },
+    {
+      "id": "rec-38",
+      "name": "Salmorejo con huevo y jamón · Monsieur Cuisine",
+      "portions": "4",
+      "ingredients": "900 g tomates pera; 6 rebanadas pan de molde blanco sin corteza; 120 ml aceite oliva virgen extra; 2 dientes ajo; 15 ml vinagre manzana; 60 g taquitos jamón curado; 3 huevos L; sal; 500 ml agua para cocer huevos (uso de máquina).",
+      "steps": "1. Partir tomates y triturar junto a ajos 30 segundos en programa Triturar.\n2. Añadir pan, vinagre y sal y triturar otros 30 segundos.\n3. Programar 2 minutos a velocidad 4 incorporando el aceite poco a poco por la tapa.\n4. Refrigerar el salmorejo hasta servir.\n5. Cocer huevos en el cestillo con 500 ml de agua mediante programa Cocer huevos, opción huevo duro.\n6. Enfriar, pelar y rallar huevos y servir sobre salmorejo con jamón.",
+      "conservation": "No indicada en la fuente; enfriar y refrigerar con prontitud los preparados perecederos. Verificar conservación específica antes de guardar.",
+      "adaptations": "Rubén: evitar ajo sólido si no lo tolera; Yolanda: contabilizar pan y ajustar ración; niños: jamón y huevo por separado.",
+      "photo": "",
+      "photo_query": "Fotografía real orientativa de Salmorejo con huevo y jamón · Monsieur Cuisine",
+      "photo_is_illustrative": true,
+      "link": "https://www.youtube.com/watch?v=BXt2Euk78-o",
+      "video_link": "https://www.youtube.com/watch?v=BXt2Euk78-o",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "Fotografía real verificada",
+        "Conservación específica no indicada en la fuente"
+      ],
+      "category": "Sopas y cremas",
+      "meal_types": [
+        "Comida",
+        "Cena"
+      ],
+      "device": "Monsieur Cuisine",
+      "photos": [],
+      "cover_emoji": "",
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "salmorejo cordobes huevo jamon",
+      "photo_policy": "Fotos reales con licencia o imágenes originales verificadas, nunca imágenes inventadas.",
+      "source_notes": "La publicación oficial agrupa salmorejo y arroz con leche en un menú. Ingredientes originales para 4 raciones.",
+      "source_type": "Vídeo oficial de Lidl España (no ficha del catálogo)",
+      "servings_basis": "4 raciones indicadas explícitamente en la fuente",
+      "source_brand": "Lidl España"
+    },
+    {
+      "id": "rec-39",
+      "name": "Arroz con leche, canela y nueces · Monsieur Cuisine",
+      "portions": "4",
+      "ingredients": "800 ml leche fresca entera; 150 g arroz; 50 g azúcar; 20 g canela molida (cantidad indicada en fuente, pendiente de revisar si resulta excesiva); 50 g nueces sin cáscara; 5 g sal (cantidad indicada en fuente, pendiente de revisar si resulta excesiva).",
+      "steps": "1. Colocar accesorio batidor en vaso y añadir leche, arroz, canela y sal.\n2. Programar cocción personalizada 25 minutos a 90 °C y velocidad 1.\n3. Añadir azúcar y programar 5 minutos a 90 °C, velocidad 1.\n4. Dejar templar 15 minutos y servir con canela y nueces picadas.",
+      "conservation": "No indicada en la fuente; enfriar y refrigerar con prontitud los preparados perecederos. Verificar conservación específica antes de guardar.",
+      "adaptations": "Rubén: leche sin lactosa; Yolanda: arroz y azúcar elevan los hidratos, adaptar azúcar o ración; revisar frutos secos para menores.",
+      "photo": "",
+      "photo_query": "Fotografía real orientativa de Arroz con leche, canela y nueces · Monsieur Cuisine",
+      "photo_is_illustrative": true,
+      "link": "https://www.youtube.com/watch?v=BXt2Euk78-o",
+      "video_link": "https://www.youtube.com/watch?v=BXt2Euk78-o",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "Fotografía real verificada",
+        "Conservación específica no indicada en la fuente"
+      ],
+      "category": "Postres",
+      "meal_types": [
+        "Postre"
+      ],
+      "device": "Monsieur Cuisine",
+      "photos": [],
+      "cover_emoji": "",
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "arroz con leche canela nueces",
+      "photo_policy": "Fotos reales con licencia o imágenes originales verificadas, nunca imágenes inventadas.",
+      "source_notes": "El título del vídeo dice 'arroz con leche de chocolate', pero los ingredientes publicados no incluyen chocolate: NO se ha añadido chocolate. Fuente indica 4 raciones.",
+      "source_type": "Vídeo oficial de Lidl España (no ficha del catálogo)",
+      "servings_basis": "4 raciones indicadas explícitamente en la fuente",
+      "source_brand": "Lidl España"
+    },
+    {
+      "id": "rec-40",
+      "name": "Cuscús con verduras y ternera · Monsieur Cuisine",
+      "portions": "4",
+      "ingredients": "500 g cuscús; 400 g ternera para estofar; 1 cebolla; 1 pimiento rojo; 1 calabacín; 1 berenjena; uvas pasas sultanas (cantidad no publicada); 150 g garbanzos cocidos; perejil; aceite oliva virgen extra; pimienta negra; sal; agua caliente para hidratar cuscús (volumen no publicado).",
+      "steps": "1. Hidratar cuscús con agua caliente y aceite; reposar al menos 5 minutos.\n2. Picar cebolla en Monsieur Cuisine con función Triturar durante 15 segundos.\n3. Añadir ternera cortada, aceite, sal y pimienta; usar programa Rehogar.\n4. Tras aproximadamente 10 minutos, incorporar pimiento, calabacín y berenjena y continuar rehogando otros 10 minutos.\n5. Añadir pasas y garbanzos escurridos. Montar vaporera llana con el cuscús; programar cocción personalizada 5 minutos a 100 °C.\n6. Servir el cuscús con la carne y verduras y decorar con perejil.",
+      "conservation": "No indicada en la fuente; enfriar y refrigerar con prontitud los preparados perecederos. Verificar conservación específica antes de guardar.",
+      "adaptations": "Rubén: cebolla, garbanzos y pasas podrían causar síntomas; ajustar según tolerancia; Yolanda: 500 g de cuscús para 4 es cantidad elevada de hidratos, controlar porción; Samuel: alternativa al arroz.",
+      "photo": "",
+      "photo_query": "Fotografía real orientativa de Cuscús con verduras y ternera · Monsieur Cuisine",
+      "photo_is_illustrative": true,
+      "link": "https://www.youtube.com/watch?v=DKiKWJWibls",
+      "video_link": "https://www.youtube.com/watch?v=DKiKWJWibls",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "Fotografía real verificada",
+        "Conservación específica no indicada en la fuente"
+      ],
+      "category": "Pasta y fideuás",
+      "meal_types": [
+        "Comida"
+      ],
+      "device": "Monsieur Cuisine",
+      "photos": [],
+      "cover_emoji": "",
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "couscous vegetables beef stew",
+      "photo_policy": "Fotos reales con licencia o imágenes originales verificadas, nunca imágenes inventadas.",
+      "source_notes": "Receta oficial para 4 raciones; volumen de agua y pasas no especificado.",
+      "source_type": "Vídeo oficial de Lidl España (no ficha del catálogo)",
+      "servings_basis": "4 raciones indicadas explícitamente en la fuente",
+      "source_brand": "Lidl España"
+    },
+    {
+      "id": "rec-41",
+      "name": "Ensalada de quinoa, huevo y verduras · Monsieur Cuisine",
+      "portions": "4",
+      "ingredients": "400 g quinoa blanca; 6 huevos; 200 g zanahoria; 240 g brócoli; 180 g tomates cherry; 10 g aceite de oliva virgen extra; 2 cdtas sal; 2 cdtas pimienta negra; 1 litro de agua indicado para cocción original de 2 raciones (cantidad para 4 no verificada).",
+      "steps": "1. Lavar quinoa y cocer en cestillo con programa Cocer arroz a 100 °C durante 30 minutos; volumen de agua para cuatro pendiente de comprobar.\n2. Cocer huevos usando programa Cocer huevos, opción huevo duro (12 minutos indicados en fuente).\n3. Cortar zanahoria en bastones y brócoli en ramilletes y cocinar al vapor 20 minutos.\n4. Enfriar y pelar huevos; cortar tomates.\n5. Saltear verduras y tomates con aceite, sal y pimienta durante 7 minutos a 120 °C con giro inverso.\n6. Mezclar con quinoa y servir con huevos en gajos.",
+      "conservation": "No indicada en la fuente; enfriar y refrigerar con prontitud los preparados perecederos. Verificar conservación específica antes de guardar.",
+      "adaptations": "Rubén: controlar porción de brócoli según tolerancia SIBO; Yolanda: contabilizar quinoa; sin lácteos.",
+      "photo": "",
+      "photo_query": "Fotografía real orientativa de Ensalada de quinoa, huevo y verduras · Monsieur Cuisine",
+      "photo_is_illustrative": true,
+      "link": "https://www.youtube.com/watch?v=n_dbqU2ncQo",
+      "video_link": "https://www.youtube.com/watch?v=n_dbqU2ncQo",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "Fotografía real verificada",
+        "Conservación específica no indicada en la fuente"
+      ],
+      "category": "Ensaladas",
+      "meal_types": [
+        "Comida",
+        "Cena"
+      ],
+      "device": "Monsieur Cuisine",
+      "photos": [],
+      "cover_emoji": "",
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "quinoa egg broccoli carrot salad",
+      "photo_policy": "Fotos reales con licencia o imágenes originales verificadas, nunca imágenes inventadas.",
+      "source_notes": "Fuente publicada para 2 personas; ingredientes duplicados matemáticamente a 4. Capacidad de cestillo y agua deben validarse para 4 raciones.",
+      "source_type": "Vídeo oficial de Lidl España (no ficha del catálogo)",
+      "servings_basis": "2 raciones originales; cantidades multiplicadas x2. Cocción por verificar.",
+      "source_brand": "Lidl España"
+    },
+    {
+      "id": "rec-42",
+      "name": "Profiteroles de crema pastelera · Monsieur Cuisine",
+      "portions": "4",
+      "ingredients": "Masa choux: 250 ml agua, 115 g mantequilla, 1 pellizco sal fina, 10 g azúcar triturado, 125 g harina trigo, 4 huevos; crema pastelera: 400 ml leche entera, 80 g azúcar, 60 g maicena, 3 huevos; decoración: azúcar triturado y chocolate negro, cantidades no publicadas.",
+      "steps": "1. Masa: calentar agua, mantequilla y sal en vaso, 5 minutos a 120 °C y velocidad 1.\n2. Añadir harina tamizada y azúcar, mezclar 5 minutos a 120 °C y velocidad 1.\n3. Añadir huevos uno a uno por bocal mezclando 4 minutos a velocidad 3 sin calentamiento.\n4. Formar piezas con manga pastelera y hornear 25 minutos a 200 °C sin abrir horno.\n5. Crema: mezclar leche, azúcar, huevos y maicena durante 7 segundos a velocidad 7.\n6. Cocinar crema 20 minutos a 110 °C y velocidad 3, añadiendo 1 minuto si está líquida; enfriar tapada a piel.\n7. Rellenar profiteroles enfriados y decorar con azúcar y chocolate fundido.",
+      "conservation": "No indicada en la fuente; enfriar y refrigerar con prontitud los preparados perecederos. Verificar conservación específica antes de guardar.",
+      "adaptations": "Rubén: mantequilla/leche sin lactosa; Yolanda: postre rico en hidratos y azúcar, ajustar porción; contiene trigo y huevo.",
+      "photo": "",
+      "photo_query": "Fotografía real orientativa de Profiteroles de crema pastelera · Monsieur Cuisine",
+      "photo_is_illustrative": true,
+      "link": "https://www.youtube.com/watch?v=5u_Pyt3-8G0",
+      "video_link": "https://www.youtube.com/watch?v=5u_Pyt3-8G0",
+      "rating": "",
+      "rating_status": "Pendiente de probar",
+      "pending": [
+        "Fotografía real verificada",
+        "Conservación específica no indicada en la fuente"
+      ],
+      "category": "Postres",
+      "meal_types": [
+        "Postre"
+      ],
+      "device": "Monsieur Cuisine",
+      "photos": [],
+      "cover_emoji": "",
+      "photo_status": "Pendiente de fotografía verificada",
+      "photo_search": "cream filled profiteroles",
+      "photo_policy": "Fotos reales con licencia o imágenes originales verificadas, nunca imágenes inventadas.",
+      "source_notes": "Fuente oficial para 4 raciones. La fuente repite 'azúcar' en la explicación de mezcla de crema; se ha incluido una sola vez. Revisar configuración exacta de temperatura de la máquina.",
+      "source_type": "Vídeo oficial de Lidl España (no ficha del catálogo)",
+      "servings_basis": "4 raciones indicadas explícitamente en la fuente",
+      "source_brand": "Lidl España"
     }
   ],
   "pending_unmatched_original_links": [
